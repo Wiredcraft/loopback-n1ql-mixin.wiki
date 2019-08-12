@@ -27,7 +27,7 @@
     - If you only have the `type` index and you have 1,000 + hotel matched records, the Query Service will fetch all matched records and sort in memory.
     - If you have `type`  and `city` index, but without the `DESC` in create statement, the Query Service will still use a memory sort. [Look at here for detail.](https://docs.couchbase.com/server/5.5/performance/index_pushdowns.html#using-index-order)
     
-    - If you have `type` and `city DESC` index, but the Query Service still using wrong index (may `type` index), try to use query option to force Query Service to use specific index, an example as follows:
+    - If you have `type` and `city DESC` index, but the Query Service still using wrong index (may be the `type` index), try to use query option to force Query Service to use specific index, an example as follows:
     
     ```javascript
     const hotels = await Hotel.query({ where: {}}, { index: 'city_type_index'});

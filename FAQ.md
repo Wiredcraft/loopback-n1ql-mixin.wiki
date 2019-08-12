@@ -4,14 +4,14 @@
 
   **Solution**: Unified the `couchbase`  SDK version.
 
-  - Use `yarn list couchbase` to list all the lib who depend on `couchbase`
+  - Use `yarn list couchbase` to list all the lib who depends on `couchbase`
   - If you want to use `couchbase==2.6.4` but the `loopback-connector-couchbase5` is using `2.6.3`, Update package.json as following:
 
-  ```json
-  "resolutions": {
-    "loopback-connector-couchbase5/**/couchbase": "^2.6.4"
-  }
-  ```
+    ```json
+    "resolutions": {
+      "loopback-connector-couchbase5/**/couchbase": "^2.6.4"
+    }
+    ```
 
 - ### N1QL query ran out of Query Service memory
 
